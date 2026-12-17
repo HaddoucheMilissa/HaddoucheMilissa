@@ -1,6 +1,6 @@
 *Welcome to my profile!* 🚀
 
-<h1 align="center">Hi 👋🏻, I'm Haddouche Milissa</h1>
+<h1 align="center">Hi 👋🏻, I'm Milissa Haddouche</h1>
 <h3 align="center">AI Engineer | Full Stack Developer | UI/UX Designer</h3>
 
 ---
